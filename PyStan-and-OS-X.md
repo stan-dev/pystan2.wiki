@@ -1,5 +1,3 @@
-# PyStan and OS X
-
 This page collects solutions to common problems encountered on Mac OS X.
 
 ## OS X Mavericks
