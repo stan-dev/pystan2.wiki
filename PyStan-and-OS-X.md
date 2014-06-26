@@ -1,3 +1,9 @@
+# PyStan and OS X
+
+This page collects solutions to common problems encountered on Mac OS X.
+
+## OS X Mavericks
+
 Many people have reported problems installing PyStan on OS X 10.9 (Mavericks). This page collects information that may be useful in getting PyStan working on OS X.
 
 From @betanalpha 
